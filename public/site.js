@@ -230,6 +230,43 @@
     });
   })();
 
+  /* ---------- Contact page: send the message to /api/contact ---------- */
+  (function () {
+    var cf = document.getElementById('wx-contact');
+    if (!cf) return;
+    var line = document.getElementById('wx-c-msgline'), done = document.getElementById('wx-c-done');
+    var btn = $('button[type=submit]', cf), sending = false;
+    var fail3 = 'We couldn’t send your message just now. Please try again in a minute, or email support@wyonolux.com.';
+    var f = function (n) { return cf.elements[n]; };
+    cf.addEventListener('input', function () { line.textContent = ''; });
+    cf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (sending) return;
+      var name = f('name').value.trim(), email = f('email').value.trim(), msg = f('message').value.trim();
+      if (!name) { line.textContent = 'Please tell us your name.'; f('name').focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { line.textContent = 'Please enter a valid email address.'; f('email').focus(); return; }
+      if (msg.length < 10) { line.textContent = 'Please write a little more so we can help.'; f('message').focus(); return; }
+      sending = true; btn.disabled = true; btn.textContent = 'SENDING…'; line.textContent = '';
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ name: name, email: email, topic: f('topic').value, message: msg, company: f('company').value, page: document.referrer || '' })
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (res.ok && data.ok) {
+            cf.hidden = true; done.hidden = false;
+            done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else {
+            line.textContent = data.message || fail3;
+            if (data.field && f(data.field)) f(data.field).focus();
+          }
+        });
+      }).catch(function () { line.textContent = fail3; }).then(function () {
+        sending = false; btn.disabled = false; btn.textContent = 'SEND MESSAGE';
+      });
+    });
+  })();
+
   /* ---------- Homepage: category filter + load more ---------- */
   var latest = $('#wx-latest');
   if (latest) {
