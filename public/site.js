@@ -102,6 +102,127 @@
     });
   }
 
+  /* ---------- Newsletter pop-up (every Subscribe button) ---------- */
+  (function () {
+    var css = '' +
+      '.wx-nl{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(10,10,11,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;transition:opacity .2s ease}' +
+      '.wx-nl.wx-on{opacity:1}' +
+      '.wx-nl[hidden]{display:none !important}' +
+      '.wx-nl-box{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow:auto;background:#16161A;color:#FFFFFF;border-radius:28px;padding:40px 36px 32px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,sans-serif;transform:translateY(16px) scale(.98);transition:transform .25s ease}' +
+      '.wx-nl.wx-on .wx-nl-box{transform:none}' +
+      '.wx-nl-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:999px;border:1px solid #3A3A40;background:transparent;color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer}' +
+      '.wx-nl-x:hover{border-color:#E4FF3C;color:#E4FF3C}' +
+      '.wx-nl-tag{display:inline-block;background:#E4FF3C;color:#0A0A0B;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;letter-spacing:.1em}' +
+      '.wx-nl h2{font-family:Anton,sans-serif;font-weight:400;font-size:52px;line-height:.95;margin:18px 0 12px;color:#E6E3FF;letter-spacing:.01em}' +
+      '.wx-nl h2 span{color:#E4FF3C}' +
+      '.wx-nl p{margin:0 0 18px;font-size:15px;line-height:1.55;color:#C9C9CF}' +
+      '.wx-nl ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}' +
+      '.wx-nl li{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.1em}' +
+      '.wx-nl li:before{content:"";width:8px;height:8px;border-radius:999px;background:#5B3CFF;flex:none}' +
+      '.wx-nl form{display:flex;gap:10px;flex-wrap:wrap}' +
+      '.wx-nl input[type=email]{flex:1 1 220px;min-width:0;height:54px;border-radius:999px;border:1px solid #3A3A40;background:#0A0A0B;color:#FFFFFF;padding:0 22px;font-size:15px;font-family:inherit;outline:none}' +
+      '.wx-nl input[type=email]:focus{border-color:#E4FF3C}' +
+      '.wx-nl button[type=submit]{flex:none;height:54px;padding:0 26px;border-radius:999px;border:0;background:#E4FF3C;color:#0A0A0B;font-size:13px;font-weight:800;letter-spacing:.1em;cursor:pointer;font-family:inherit}' +
+      '.wx-nl button[type=submit]:disabled{opacity:.6;cursor:default}' +
+      '.wx-nl-msg{min-height:20px;margin-top:10px;font-size:13px;color:#FF6B3D}' +
+      '.wx-nl-fine{margin-top:6px;font-size:12px;color:#8A8A93}' +
+      '.wx-nl-fine a{color:#C9C9CF;text-decoration:underline}' +
+      '.wx-nl-done{text-align:center;padding:12px 0 4px}' +
+      '.wx-nl-done .wx-nl-check{width:64px;height:64px;border-radius:999px;background:#E4FF3C;color:#0A0A0B;display:flex;align-items:center;justify-content:center;margin:0 auto}' +
+      '@media (max-width:520px){.wx-nl{align-items:flex-end;padding:0}.wx-nl-box{border-radius:28px 28px 0 0;padding:36px 22px 28px;max-height:92vh}.wx-nl h2{font-size:42px}.wx-nl button[type=submit]{width:100%}}';
+    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+
+    var wrap = document.createElement('div');
+    wrap.className = 'wx-nl'; wrap.hidden = true;
+    wrap.innerHTML = '' +
+      '<div class="wx-nl-box" role="dialog" aria-modal="true" aria-labelledby="wx-nl-title">' +
+        '<button type="button" class="wx-nl-x" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+        '<div class="wx-nl-form">' +
+          '<span class="wx-nl-tag">FREE WEEKLY NEWSLETTER</span>' +
+          '<h2 id="wx-nl-title">PLUG IN.<br><span>LEVEL UP.</span></h2>' +
+          '<p>One email a week with the best of Wyonolux: clear guides, honest picks and tech worth your money.</p>' +
+          '<ul><li>WEEKLY TECH BRIEFING</li><li>NEW GUIDES &amp; BUYING ADVICE</li><li>DEALS WORTH YOUR MONEY</li></ul>' +
+          '<form novalidate>' +
+            '<label for="wx-nl-email" style="position:absolute;left:-9999px">Email address</label>' +
+            '<input type="email" id="wx-nl-email" placeholder="you@email.com" autocomplete="email" required>' +
+            '<input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">' +
+            '<button type="submit">JOIN FREE</button>' +
+          '</form>' +
+          '<div class="wx-nl-msg" role="status" aria-live="polite"></div>' +
+          '<div class="wx-nl-fine">No spam. Unsubscribe anytime. See our <a href="/pages/privacy.html">Privacy Policy</a>.</div>' +
+        '</div>' +
+        '<div class="wx-nl-done" hidden>' +
+          '<div class="wx-nl-check"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>' +
+          '<h2>YOU’RE <span>IN!</span></h2>' +
+          '<p>Thanks for subscribing. Your first Wyonolux briefing lands in your inbox this week.</p>' +
+          '<button type="submit" class="wx-nl-ok">KEEP READING</button>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(wrap);
+
+    var box = $('.wx-nl-box', wrap), f = $('form', wrap), em = $('#wx-nl-email', wrap), hp = $('input[name=company]', wrap);
+    var go = $('button[type=submit]', f), msg2 = $('.wx-nl-msg', wrap), formView = $('.wx-nl-form', wrap), doneView = $('.wx-nl-done', wrap);
+    var before = null, busy2 = false;
+    var fail2 = 'We couldn’t sign you up just now. Please try again in a minute.';
+
+    function open() {
+      before = document.activeElement;
+      if (!$('[data-if="menuOpen"]') || $('[data-if="menuOpen"]').hidden) { /* menu closed */ } else { setMenu(false); }
+      wrap.hidden = false;
+      document.documentElement.style.overflow = 'hidden';
+      requestAnimationFrame(function () { wrap.classList.add('wx-on'); });
+      setTimeout(function () { (doneView.hidden ? em : $('.wx-nl-ok', wrap)).focus(); }, 60);
+    }
+    function close() {
+      wrap.classList.remove('wx-on');
+      setTimeout(function () { wrap.hidden = true; }, 180);
+      document.documentElement.style.overflow = '';
+      if (before && before.focus) before.focus();
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href="#subscribe"], a[href="/#subscribe"]');
+      if (!a) return;
+      e.preventDefault();
+      open();
+    });
+    $('.wx-nl-x', wrap).addEventListener('click', close);
+    $('.wx-nl-ok', wrap).addEventListener('click', close);
+    wrap.addEventListener('mousedown', function (e) { if (e.target === wrap) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (wrap.hidden) return;
+      if (e.key === 'Escape') { close(); return; }
+      if (e.key === 'Tab') {
+        var items = $$('button, input:not([tabindex="-1"]), a[href]', box).filter(function (el) { return el.offsetParent !== null; });
+        if (!items.length) return;
+        var first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    em.addEventListener('input', function () { msg2.textContent = ''; });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy2) return;
+      var email = em.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg2.textContent = 'Please enter a valid email address.'; em.focus(); return; }
+      busy2 = true; go.disabled = true; go.textContent = 'JOINING…'; msg2.textContent = '';
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ email: email, company: hp.value })
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (res.ok && data.ok) {
+            formView.hidden = true; doneView.hidden = false; $('.wx-nl-ok', wrap).focus();
+            show('subOpen', false); show('subDone', true);
+          } else msg2.textContent = data.message || fail2;
+        });
+      }).catch(function () { msg2.textContent = fail2; }).then(function () {
+        busy2 = false; go.disabled = false; go.textContent = 'JOIN FREE';
+      });
+    });
+  })();
+
   /* ---------- Homepage: category filter + load more ---------- */
   var latest = $('#wx-latest');
   if (latest) {
