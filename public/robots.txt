@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wyonolux.netlify.app/sitemap.xml
+Sitemap: https://wyonolux.com/sitemap.xml
