@@ -44,7 +44,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 .wx-track{scrollbar-width:none}.wx-track::-webkit-scrollbar{display:none}
 .wx-tile{width:272px}
 @media (max-width:760px){.wx-tile{width:78vw;height:320px !important}}
-.wx-topic:hover{text-decoration:underline !important;text-underline-offset:4px}</style>
+.wx-topic:hover{text-decoration:underline !important;text-underline-offset:4px}@media (max-width:760px){.wx-hero-title{margin:12px -20px 0 !important}.wx-hero-card{margin-top:28px !important}}</style>
 <style>[data-if]{display:contents}[hidden]{display:none !important}</style>
 <script src="/site.js" defer></script>
 </head>
@@ -74,9 +74,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section style="max-width: 1360px; margin: 0 auto; padding: 24px 32px 72px; position: relative; min-height: 640px">
     <svg viewBox="0 0 1360 640" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0"><path d="M60 120 C 260 40, 180 420, 380 400 S 700 200, 820 380 S 1180 520, 1340 300" fill="none" stroke="#6B6B73" stroke-width="1.5"></path></svg>
-    <h1 style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(88px, 15vw, 230px); line-height: 0.88; margin: 0; color: #E6E3FF; text-align: center; letter-spacing: -0.01em; position: relative; z-index: 1">DECODE<br>TOMORROW</h1>
+    <h1 class="wx-hero-title" aria-label="Plug in, level up" style="margin: 0 auto; max-width: 1300px; position: relative; z-index: 1; line-height: 0">
+      <svg viewBox="0 0 1300 470" role="img" aria-hidden="true" style="display: block; width: 100%; height: auto; overflow: visible">
+        <path d="M206 110 C 120 110, 150 250, 30 262" fill="none" stroke="#E4FF3C" stroke-width="9" stroke-linecap="round"></path>
+        <rect x="200" y="76" width="88" height="68" rx="16" fill="#E4FF3C"></rect>
+        <rect x="182" y="96" width="22" height="28" rx="6" fill="#E4FF3C"></rect>
+        <rect x="286" y="88" width="44" height="12" rx="4" fill="#E6E3FF"></rect>
+        <rect x="286" y="120" width="44" height="12" rx="4" fill="#E6E3FF"></rect>
+        <text x="650" y="205" text-anchor="middle" textLength="613" lengthAdjust="spacingAndGlyphs" font-family="Anton, Impact, sans-serif" font-size="220" fill="none" stroke="#E6E3FF" stroke-width="3">PLUG IN</text>
+        <path d="M1032 26 L 986 122 L 1026 122 L 1006 206 L 1078 94 L 1036 94 L 1062 26 Z" fill="#5B3CFF"></path>
+        <circle cx="196" cy="346" r="56" fill="#5B3CFF"></circle>
+        <path d="M196 376 V 318 M 172 340 L 196 316 L 220 340" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path>
+        <text x="650" y="440" text-anchor="middle" textLength="719" lengthAdjust="spacingAndGlyphs" font-family="Anton, Impact, sans-serif" font-size="220" fill="#E6E3FF">LEVEL UP</text>
+        <rect x="1042" y="390" width="26" height="50" rx="5" fill="#E4FF3C" opacity="0.45"></rect>
+        <rect x="1080" y="350" width="26" height="90" rx="5" fill="#E4FF3C" opacity="0.65"></rect>
+        <rect x="1118" y="310" width="26" height="130" rx="5" fill="#E4FF3C" opacity="0.85"></rect>
+        <rect x="1156" y="270" width="26" height="170" rx="5" fill="#E4FF3C"></rect>
+      </svg>
+    </h1>
 
-    <div style="position: relative; z-index: 2; width: 300px; height: 380px; margin: -230px auto 0">
+    <div class="wx-hero-card" style="position: relative; z-index: 2; width: 300px; height: 380px; margin: -20px auto 0">
       <div style="position: absolute; inset: 0; background: #5B3CFF; border-radius: 22px; transform: rotate(-9deg) translate(-26px, 6px)"></div>
       <div style="position: absolute; inset: 0; background: #FFFFFF; border-radius: 22px; transform: rotate(-4deg) translate(-10px, 2px)"></div>
       <div style="position: absolute; inset: 0; background: #16161A; border-radius: 22px; overflow: hidden; border: 6px solid #FFFFFF">
