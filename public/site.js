@@ -272,6 +272,40 @@
   messageForm('wx-contact', 'wx-c-msgline', 'wx-c-done', 'contact', 'SEND MESSAGE');
   messageForm('wx-advertise', 'wx-a-msgline', 'wx-a-done', 'advertise', 'SEND INQUIRY');
 
+  /* ---------- Explore button: open a random article ---------- */
+  // The list comes from the sitemap, so new articles join automatically.
+  // Without the list (offline, or an error) the link falls back to the full article library.
+  (function () {
+    var pool = null;
+    function load() {
+      if (pool) return Promise.resolve(pool);
+      return fetch('/sitemap.xml').then(function (r) { return r.text(); }).then(function (xml) {
+        var found = xml.match(/<loc>[^<]*\/articles\/[^<]+<\/loc>/g) || [];
+        pool = found.map(function (l) { return new URL(l.slice(5, -6)).pathname; });
+        return pool;
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-surprise]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+      e.preventDefault();
+      var fallback = a.getAttribute('href');
+      load().then(function (list) {
+        if (!list.length) { location.href = fallback; return; }
+        var last = null;
+        try { last = sessionStorage.getItem('wx-last-surprise'); } catch (err) {}
+        var pick = list[Math.floor(Math.random() * list.length)];
+        if (list.length > 1) while (pick === last) pick = list[Math.floor(Math.random() * list.length)];
+        try { sessionStorage.setItem('wx-last-surprise', pick); } catch (err) {}
+        location.href = pick;
+      }).catch(function () { location.href = fallback; });
+    });
+    // warm the list when someone is about to tap
+    $$('a[data-surprise]').forEach(function (a) {
+      ['mouseenter', 'touchstart', 'focus'].forEach(function (ev) { a.addEventListener(ev, function () { load().catch(function () {}); }, { once: true, passive: true }); });
+    });
+  })();
+
   /* ---------- Homepage: category filter + load more ---------- */
   var latest = $('#wx-latest');
   if (latest) {
