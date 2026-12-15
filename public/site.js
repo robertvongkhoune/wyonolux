@@ -102,6 +102,91 @@
     });
   }
 
+  /* ---------- Homepage: category filter + load more ---------- */
+  var latest = $('#wx-latest');
+  if (latest) {
+    var PAGE = 12;
+    var all = $$('[data-cat]', latest);
+    var chips = $$('[data-filter]');
+    var moreBtn = $('#wx-more');
+    var countEl = $('#wx-latest-count');
+    var filter = 'all', limit = PAGE;
+    var paintChip = function (c, on) {
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      c.style.background = on ? '#0A0A0B' : 'transparent';
+      c.style.color = on ? '#FFFFFF' : '#0A0A0B';
+    };
+    var draw = function () {
+      var pool = all.filter(function (c) { return filter === 'all' || c.getAttribute('data-cat') === filter; });
+      all.forEach(function (c) { c.hidden = true; });
+      pool.forEach(function (c, i) { c.hidden = i >= limit; });
+      var shownN = Math.min(limit, pool.length);
+      if (countEl) countEl.textContent = 'Showing ' + shownN + ' of ' + pool.length + ' articles';
+      if (moreBtn) moreBtn.hidden = shownN >= pool.length;
+    };
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        filter = c.getAttribute('data-filter'); limit = PAGE;
+        chips.forEach(function (o) { paintChip(o, o === c); });
+        draw();
+      });
+    });
+    if (moreBtn) moreBtn.addEventListener('click', function () {
+      var firstNew = $$('[data-cat]', latest).filter(function (c) { return c.hidden && (filter === 'all' || c.getAttribute('data-cat') === filter); })[0];
+      limit += PAGE; draw();
+      if (firstNew) { var link = firstNew.focus ? firstNew : null; if (link) link.focus({ preventScroll: true }); }
+    });
+    draw();
+  }
+
+  /* ---------- Article: reading progress + back to top ---------- */
+  var bar = $('.wx-progress');
+  var toTop = $('.wx-totop');
+  var article = $('article.wx-body');
+  if (bar || toTop) {
+    var ticking = false;
+    var onScroll = function () {
+      ticking = false;
+      var y = window.scrollY || document.documentElement.scrollTop;
+      if (bar && article) {
+        var start = article.offsetTop - window.innerHeight * 0.3;
+        var end = article.offsetTop + article.offsetHeight - window.innerHeight;
+        var pct = Math.min(1, Math.max(0, (y - start) / Math.max(1, end - start)));
+        bar.style.width = (pct * 100).toFixed(2) + '%';
+      }
+      if (toTop) toTop.classList.toggle('wx-show', y > window.innerHeight * 1.2);
+    };
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Article: share buttons ---------- */
+  var shareBox = $('[data-share]');
+  if (shareBox) {
+    var pageUrl = window.location.origin + window.location.pathname;
+    var pageTitle = (document.querySelector('h1') || {}).textContent || document.title;
+    var enc = encodeURIComponent;
+    var links = {
+      x: 'https://twitter.com/intent/tweet?text=' + enc(pageTitle) + '&url=' + enc(pageUrl),
+      facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(pageUrl),
+      linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + enc(pageUrl),
+      email: 'mailto:?subject=' + enc(pageTitle) + '&body=' + enc('Thought you might like this from Wyonolux: ' + pageUrl)
+    };
+    $$('a[data-share]').forEach(function (a) { var k = a.getAttribute('data-share'); if (links[k]) a.href = links[k]; });
+    var native = $('[data-share="native"]');
+    if (native && navigator.share) {
+      native.hidden = false;
+      native.addEventListener('click', function () { navigator.share({ title: pageTitle, url: pageUrl }).catch(function () {}); });
+    }
+    var copy = $('[data-share="copy"]');
+    if (copy) copy.addEventListener('click', function () {
+      var label = copy.querySelector('span') || copy;
+      var done = function () { label.textContent = 'Copied!'; setTimeout(function () { label.textContent = 'Copy link'; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(pageUrl).then(done, function () { window.prompt('Copy this link:', pageUrl); });
+      else window.prompt('Copy this link:', pageUrl);
+    });
+  }
+
   /* ---------- Search ---------- */
   var q = $('#wx-q');
   if (q) {

@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy & Security — Wyonolux</title>
 <meta name="description" content="Simple steps to protect your accounts, your data and your family online.">
+<link rel="canonical" href="https://wyonolux.netlify.app/categories/privacy-security.html">
+<meta property="og:site_name" content="Wyonolux">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy &amp; Security — Wyonolux">
+<meta property="og:description" content="Simple steps to protect your accounts, your data and your family online.">
+<meta property="og:url" content="https://wyonolux.netlify.app/categories/privacy-security.html">
+<meta property="og:image" content="https://wyonolux.netlify.app/img/public-wifi-tall.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,6 +26,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 .wx-body ul,.wx-body ol{margin:0 0 22px;padding-left:22px}.wx-body li{margin-bottom:10px}
 .wx-body strong{color:#0A0A0B}
 .wx-hero{aspect-ratio:21/9}
+.wx-totop{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .2s,transform .2s}.wx-totop.wx-show{opacity:1;pointer-events:auto;transform:none}
 @media (max-width:700px){.wx-hero{aspect-ratio:4/5;object-position:center 30% !important}}
 
 
@@ -35,6 +45,8 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 <body>
 
 <div id="top" style="font-family: Inter, system-ui, sans-serif; color: #0A0A0B; background: #F4F4F1; width: 100%; overflow: hidden">
+<div class="wx-progress" aria-hidden="true" style="position: fixed; top: 0; left: 0; height: 4px; width: 0; background: #E4FF3C; z-index: 90"></div>
+<a class="wx-totop" href="#top" aria-label="Back to top" style="position: fixed; right: 20px; bottom: 20px; z-index: 80; width: 52px; height: 52px; border-radius: 999px; background: #0A0A0B; color: #E4FF3C; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.25)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg></a>
 <header style="background: #0A0A0B; color: #FFFFFF">
 <nav style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
 <a href="/" style="display: flex; align-items: center; gap: 10px; font-family: Anton, sans-serif; font-size: 24px; letter-spacing: 0.06em"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E4FF3C"></circle><path d="M7 10l4 11 4-8 4 8 4-11" fill="none" stroke="#0A0A0B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path></svg>WYONOLUX</a>
@@ -52,7 +64,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 </section>
 <section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 80px">
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 28px 20px">
-<a href="/articles/public-wifi.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/public-wifi.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/public-wifi-tall.jpg" alt="Smiling man in a camel coat holding a coffee and a laptop showing a green padlock" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
@@ -60,7 +72,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Public Wi-Fi: How to Stay Safe on Free Networks</h3>
     </a>
-<a href="/articles/two-factor-auth.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/two-factor-auth.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/two-factor-auth-tall.jpg" alt="Smiling man in a gray hoodie giving a thumbs up and holding a phone showing a green padlock" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
@@ -68,7 +80,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Two-Factor Authentication in 15 Minutes</h3>
     </a>
-<a href="/articles/spotting-scams.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/spotting-scams.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/spotting-scams-tall.jpg" alt="Skeptical man in a navy bomber jacket eyeing a suspicious message on his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
@@ -76,7 +88,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Spotting Scams: Phishing Texts, Fake Calls and How to Stay Safe</h3>
     </a>
-<a href="/articles/password-managers.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/password-managers.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/password-managers.jpg" alt="Smiling man in a yellow hoodie holding up a phone showing a glowing key icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
@@ -84,7 +96,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Password Managers Explained: Why You Need One and How to Switch</h3>
     </a>
-<a href="/articles/parental-controls.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/parental-controls.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/parental-controls.jpg" alt="Smiling father and son looking at a tablet together on the sofa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">FAMILY</span>
@@ -92,7 +104,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">3 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Kids and Screens: A Practical Guide to Parental Controls</h3>
     </a>
-<a href="/articles/privacy-checkup.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/privacy-checkup.html" data-cat="privacy-security" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/privacy-checkup.jpg" alt="Man in glasses holding a smartphone showing a glowing padlock icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>

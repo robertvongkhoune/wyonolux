@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Phones & Laptops — Wyonolux</title>
 <meta name="description" content="Buying guides, fixes and explainers for the devices you carry every day.">
+<link rel="canonical" href="https://wyonolux.netlify.app/categories/phones-laptops.html">
+<meta property="og:site_name" content="Wyonolux">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phones &amp; Laptops — Wyonolux">
+<meta property="og:description" content="Buying guides, fixes and explainers for the devices you carry every day.">
+<meta property="og:url" content="https://wyonolux.netlify.app/categories/phones-laptops.html">
+<meta property="og:image" content="https://wyonolux.netlify.app/img/portable-ssd-tall.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,6 +26,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 .wx-body ul,.wx-body ol{margin:0 0 22px;padding-left:22px}.wx-body li{margin-bottom:10px}
 .wx-body strong{color:#0A0A0B}
 .wx-hero{aspect-ratio:21/9}
+.wx-totop{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .2s,transform .2s}.wx-totop.wx-show{opacity:1;pointer-events:auto;transform:none}
 @media (max-width:700px){.wx-hero{aspect-ratio:4/5;object-position:center 30% !important}}
 
 
@@ -35,6 +45,8 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 <body>
 
 <div id="top" style="font-family: Inter, system-ui, sans-serif; color: #0A0A0B; background: #F4F4F1; width: 100%; overflow: hidden">
+<div class="wx-progress" aria-hidden="true" style="position: fixed; top: 0; left: 0; height: 4px; width: 0; background: #E4FF3C; z-index: 90"></div>
+<a class="wx-totop" href="#top" aria-label="Back to top" style="position: fixed; right: 20px; bottom: 20px; z-index: 80; width: 52px; height: 52px; border-radius: 999px; background: #0A0A0B; color: #E4FF3C; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.25)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg></a>
 <header style="background: #0A0A0B; color: #FFFFFF">
 <nav style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
 <a href="/" style="display: flex; align-items: center; gap: 10px; font-family: Anton, sans-serif; font-size: 24px; letter-spacing: 0.06em"><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E4FF3C"></circle><path d="M7 10l4 11 4-8 4 8 4-11" fill="none" stroke="#0A0A0B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path></svg>WYONOLUX</a>
@@ -52,7 +64,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
 </section>
 <section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 80px">
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 28px 20px">
-<a href="/articles/portable-ssd.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/portable-ssd.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/portable-ssd-tall.jpg" alt="Excited man holding up an orange portable SSD beside his laptop" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -60,7 +72,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Portable SSDs: Fast, Tiny Storage Explained</h3>
     </a>
-<a href="/articles/laptop-care.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/laptop-care.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/laptop-care-tall.jpg" alt="Man wiping a laptop screen with a microfiber cloth" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -68,7 +80,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Keep Your Laptop Running Like New</h3>
     </a>
-<a href="/articles/wireless-charging.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/wireless-charging.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/wireless-charging-tall.jpg" alt="Man placing his phone on a glowing wireless charging pad" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -76,7 +88,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Wireless Charging Explained: Qi2, MagSafe and More</h3>
     </a>
-<a href="/articles/monitor-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/monitor-guide.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/monitor-guide-tall.jpg" alt="Man adjusting a computer monitor at a white desk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
@@ -84,7 +96,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Choose a Computer Monitor</h3>
     </a>
-<a href="/articles/photo-organizing.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/photo-organizing.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/photo-organizing-tall.jpg" alt="Man in an armchair scrolling through a photo grid on a tablet" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
@@ -92,7 +104,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Tame Your Camera Roll: How to Organize Thousands of Photos</h3>
     </a>
-<a href="/articles/esim-explained.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/esim-explained.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/esim-explained-tall.jpg" alt="Grinning traveler with a backpack and suitcase holding up a phone showing full signal bars" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -100,7 +112,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">eSIMs Explained: The SIM Card Without the Card</h3>
     </a>
-<a href="/articles/phone-accessibility.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/phone-accessibility.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/phone-accessibility-tall.jpg" alt="Smiling man in glasses holding up a phone showing the accessibility icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
@@ -108,7 +120,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Hidden Phone Accessibility Features Everyone Should Know</h3>
     </a>
-<a href="/articles/mechanical-keyboards.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/mechanical-keyboards.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/mechanical-keyboards-tall.jpg" alt="Grinning man with headphones around his neck holding up a colorful mechanical keyboard" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
@@ -116,7 +128,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Mechanical Keyboards: A Beginner's Guide</h3>
     </a>
-<a href="/articles/phone-photography.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/phone-photography.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/phone-photography-tall.jpg" alt="Smiling man in a rust corduroy shirt crouching to take a photo with his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
@@ -124,7 +136,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">12 Ways to Take Better Photos With Your Phone</h3>
     </a>
-<a href="/articles/cloud-storage.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/cloud-storage.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/cloud-storage-tall.jpg" alt="Smiling man in a blue shirt holding up a phone and a laptop showing the same photo gallery" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -132,7 +144,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Cloud Storage Compared: Which Plan Is Right for You?</h3>
     </a>
-<a href="/articles/portable-power.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/portable-power.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/portable-power-tall.jpg" alt="Smiling man in an olive jacket holding a power bank that is charging his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
@@ -140,7 +152,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Power Banks and Portable Power Stations, Explained</h3>
     </a>
-<a href="/articles/phone-battery-life.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/phone-battery-life.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/phone-battery-life-tall.jpg" alt="Smiling man in a blue windbreaker pointing at a phone showing a full battery" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
@@ -148,7 +160,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Make Your Phone Battery Last All Day</h3>
     </a>
-<a href="/articles/slow-phone-fixes.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/slow-phone-fixes.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/slow-phone-fixes-tall.jpg" alt="Man with curly hair in a mustard sweater squinting at a slow phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -156,7 +168,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Phone Running Slow? 10 Fixes Before You Upgrade</h3>
     </a>
-<a href="/articles/backups-made-simple.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/backups-made-simple.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/backups-made-simple-tall.jpg" alt="Smiling man in a teal overshirt holding up an external drive with a laptop under his arm" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -164,7 +176,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Backups Made Simple: How to Never Lose Your Photos and Files</h3>
     </a>
-<a href="/articles/budget-tablets.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/budget-tablets.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/budget-tablets.jpg" alt="Smiling man reclining in a leather chair reading on a tablet" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
@@ -172,7 +184,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Budget Tablets for Reading, Streaming and School</h3>
     </a>
-<a href="/articles/usb-c-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/usb-c-guide.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/usb-c-guide.jpg" alt="Smiling man holding coiled USB-C cables in one hand and a charger in the other" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -180,7 +192,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">USB-C, Finally: The Simple Guide to Cables, Chargers and Speeds</h3>
     </a>
-<a href="/articles/home-office-upgrade.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/home-office-upgrade.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/home-office-upgrade.jpg" alt="Smiling man typing at a tidy home office desk with a monitor, laptop stand and lamp" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
@@ -188,7 +200,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Home Office Upgrade: Small Changes That Make a Big Difference</h3>
     </a>
-<a href="/articles/budget-laptops.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/budget-laptops.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/budget-laptops.jpg" alt="Student smiling while typing on a laptop at a desk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
@@ -196,7 +208,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Budget Laptops for Students and Side Hustlers</h3>
     </a>
-<a href="/articles/smartphone-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/smartphone-guide.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/smartphone-guide.jpg" alt="Smiling man holding up three smartphones to compare them" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
@@ -204,7 +216,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Smartphone Buyer's Guide: Which Phone Fits Your Life?</h3>
     </a>
-<a href="/articles/chip-race.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/chip-race.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/chip-race.jpg" alt="Engineer in a cleanroom suit holding up a rainbow-colored silicon wafer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
@@ -212,7 +224,7 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.8}
       <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
       <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Inside the Chip Race: Why Processors Shape Everything You Use</h3>
     </a>
-<a href="/articles/work-anywhere-kit.html" style="display: flex; flex-direction: column; gap: 14px">
+<a href="/articles/work-anywhere-kit.html" data-cat="phones-laptops" style="display: flex; flex-direction: column; gap: 14px">
       <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
         <img src="/img/work-anywhere-kit.jpg" alt="Smiling man working on a laptop at a café table with earbuds, charger, power bank and latte" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
         <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
