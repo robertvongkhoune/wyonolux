@@ -108,7 +108,7 @@
       '.wx-nl{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(10,10,11,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;transition:opacity .2s ease}' +
       '.wx-nl.wx-on{opacity:1}' +
       '.wx-nl[hidden]{display:none !important}' +
-      '.wx-nl-box{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow:auto;background:#16161A;color:#FFFFFF;border-radius:28px;padding:40px 36px 32px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,sans-serif;transform:translateY(16px) scale(.98);transition:transform .25s ease}' +
+      '.wx-nl-box{outline:none;position:relative;width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow:auto;background:#16161A;color:#FFFFFF;border-radius:28px;padding:40px 36px 32px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,sans-serif;transform:translateY(16px) scale(.98);transition:transform .25s ease}' +
       '.wx-nl.wx-on .wx-nl-box{transform:none}' +
       '.wx-nl-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:999px;border:1px solid #3A3A40;background:transparent;color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer}' +
       '.wx-nl-x:hover{border-color:#E4FF3C;color:#E4FF3C}' +
@@ -120,7 +120,7 @@
       '.wx-nl li{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.1em}' +
       '.wx-nl li:before{content:"";width:8px;height:8px;border-radius:999px;background:#5B3CFF;flex:none}' +
       '.wx-nl form{display:flex;gap:10px;flex-wrap:wrap}' +
-      '.wx-nl input[type=email]{flex:1 1 220px;min-width:0;height:54px;border-radius:999px;border:1px solid #3A3A40;background:#0A0A0B;color:#FFFFFF;padding:0 22px;font-size:15px;font-family:inherit;outline:none}' +
+      '.wx-nl input[type=email]{flex:1 1 220px;min-width:0;height:54px;border-radius:999px;border:1px solid #3A3A40;background:#0A0A0B;color:#FFFFFF;padding:0 22px;font-size:16px;font-family:inherit;outline:none}' +
       '.wx-nl input[type=email]:focus{border-color:#E4FF3C}' +
       '.wx-nl button[type=submit]{flex:none;height:54px;padding:0 26px;border-radius:999px;border:0;background:#E4FF3C;color:#0A0A0B;font-size:13px;font-weight:800;letter-spacing:.1em;cursor:pointer;font-family:inherit}' +
       '.wx-nl button[type=submit]:disabled{opacity:.6;cursor:default}' +
@@ -135,7 +135,7 @@
     var wrap = document.createElement('div');
     wrap.className = 'wx-nl'; wrap.hidden = true;
     wrap.innerHTML = '' +
-      '<div class="wx-nl-box" role="dialog" aria-modal="true" aria-labelledby="wx-nl-title">' +
+      '<div class="wx-nl-box" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="wx-nl-title">' +
         '<button type="button" class="wx-nl-x" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
         '<div class="wx-nl-form">' +
           '<span class="wx-nl-tag">FREE WEEKLY NEWSLETTER</span>' +
@@ -171,7 +171,12 @@
       wrap.hidden = false;
       document.documentElement.style.overflow = 'hidden';
       requestAnimationFrame(function () { wrap.classList.add('wx-on'); });
-      setTimeout(function () { (doneView.hidden ? em : $('.wx-nl-ok', wrap)).focus(); }, 60);
+      var touch = window.matchMedia && window.matchMedia('(hover: none), (pointer: coarse)').matches;
+      setTimeout(function () {
+        if (!doneView.hidden) $('.wx-nl-ok', wrap).focus({ preventScroll: true });
+        else if (touch) box.focus({ preventScroll: true });
+        else em.focus();
+      }, 60);
     }
     function close() {
       wrap.classList.remove('wx-on');
