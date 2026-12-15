@@ -118,6 +118,7 @@
       '.wx-nl p{margin:0 0 18px;font-size:15px;line-height:1.55;color:#C9C9CF}' +
       '.wx-nl ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}' +
       '.wx-nl li{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.1em}' +
+      '.wx-nl li a{color:#FFFFFF;text-decoration:none;border-bottom:1px solid transparent}.wx-nl li a:hover{color:#E4FF3C;border-bottom-color:#E4FF3C}' +
       '.wx-nl li:before{content:"";width:8px;height:8px;border-radius:999px;background:#5B3CFF;flex:none}' +
       '.wx-nl form{display:flex;gap:10px;flex-wrap:wrap}' +
       '.wx-nl input[type=email]{flex:1 1 220px;min-width:0;height:54px;border-radius:999px;border:1px solid #3A3A40;background:#0A0A0B;color:#FFFFFF;padding:0 22px;font-size:16px;font-family:inherit;outline:none}' +
@@ -141,7 +142,7 @@
           '<span class="wx-nl-tag">FREE WEEKLY NEWSLETTER</span>' +
           '<h2 id="wx-nl-title">PLUG IN.<br><span>LEVEL UP.</span></h2>' +
           '<p>One email a week with the best of Wyonolux: clear guides, honest picks and tech worth your money.</p>' +
-          '<ul><li>WEEKLY TECH BRIEFING</li><li>NEW GUIDES &amp; BUYING ADVICE</li><li>DEALS WORTH YOUR MONEY</li></ul>' +
+          '<ul><li><a href="/#latest">WEEKLY TECH BRIEFING</a></li><li><a href="/search.html?q=buying">NEW GUIDES &amp; BUYING ADVICE</a></li><li><a href="/search.html?q=budget">DEALS WORTH YOUR MONEY</a></li></ul>' +
           '<form novalidate>' +
             '<label for="wx-nl-email" style="position:absolute;left:-9999px">Email address</label>' +
             '<input type="email" id="wx-nl-email" placeholder="you@email.com" autocomplete="email" required>' +
@@ -191,6 +192,7 @@
       open();
     });
     $('.wx-nl-x', wrap).addEventListener('click', close);
+    $$('ul a', wrap).forEach(function (a) { a.addEventListener('click', close); });
     $('.wx-nl-ok', wrap).addEventListener('click', close);
     wrap.addEventListener('mousedown', function (e) { if (e.target === wrap) close(); });
     document.addEventListener('keydown', function (e) {
