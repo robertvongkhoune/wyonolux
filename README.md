@@ -1,0 +1,18 @@
+# Wyonolux website (ready for Netlify)
+
+What's inside
+- public/                    the website: index.html, 70 articles, 5 category pages, search, tech calendar, About, Privacy, 404, images
+- netlify/functions/subscribe.mjs   newsletter signup (saves emails to Resend)
+- netlify.toml               tells Netlify where the site and function are
+
+Deploy (keeps the newsletter signup working)
+1. Put this folder in a new GitHub repository (github.com > New repository > upload these files).
+2. In Netlify: Add new project > Import an existing project > GitHub > pick the repo.
+   Build command: leave empty. Publish directory: public (already set in netlify.toml).
+3. Site configuration > Environment variables > add:
+   RESEND_API_KEY     your full-access Resend key (mark as secret, scope: Functions)
+   RESEND_SEGMENT_ID  e97bfa73-e30c-4b04-9f1c-f0a2e604ebcd
+4. Deploys > Trigger deploy.
+5. Domain management > Add a domain > your GoDaddy domain, then follow Netlify's DNS steps.
+
+Quick preview only (no newsletter signup): drag the "public" folder onto https://app.netlify.com/drop

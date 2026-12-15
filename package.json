@@ -1,0 +1,6 @@
+{
+  "name": "wyonolux",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" }
+}

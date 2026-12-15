@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wyonolux — Homepage</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0A0B}
+a{color:inherit;text-decoration:none}a:hover{opacity:.8}
+*{box-sizing:border-box}
+
+.wx-burger{display:none}
+@media (max-width:760px){.wx-links{display:none !important}.wx-burger{display:flex !important}}
+@keyframes wxIn{from{transform:translateX(100%)}to{transform:none}}
+@keyframes wxFade{from{opacity:0}to{opacity:1}}
+.wx-drawer{animation:wxIn .28s ease-out}
+.wx-scrim{animation:wxFade .28s ease-out}
+.wx-drawer a.wx-big:hover{color:#E4FF3C;opacity:1}
+.wx-drawer a.wx-small:hover{color:#FFFFFF;opacity:1}
+
+.wx-track{scrollbar-width:none}.wx-track::-webkit-scrollbar{display:none}
+.wx-tile{width:272px}
+@media (max-width:760px){.wx-tile{width:78vw;height:320px !important}}
+</style>
+<style>[data-if]{display:contents}[hidden]{display:none !important}</style>
+<script src="/site.js" defer></script>
+</head>
+<body>
+
+<div id="top" style="font-family: Inter, system-ui, sans-serif; color: #0A0A0B; background: #F4F4F1; width: 100%; overflow: hidden">
+
+
+<header style="background: #0A0A0B; color: #FFFFFF; position: relative; overflow: hidden">
+  <nav style="max-width: 1360px; margin: 0 auto; padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; position: relative; z-index: 3">
+    <div class="wx-links" style="display: flex; gap: 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; flex-wrap: wrap">
+      <a href="#latest">Latest</a><a href="/categories/phones-laptops.html">Gadgets</a><a href="/categories/tech-lifestyle.html">Lifestyle</a><a href="#events">Events</a>
+    </div>
+    <a href="#" style="display: flex; align-items: center; gap: 10px; font-family: Anton, sans-serif; font-size: 26px; letter-spacing: 0.06em">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#E4FF3C"></circle><path d="M7 10l4 11 4-8 4 8 4-11" fill="none" stroke="#0A0A0B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"></path></svg>
+      WYONOLUX
+    </a>
+    <div style="display: flex; gap: 12px; align-items: center"><button class="wx-burger" aria-label="Open menu" aria-expanded="false" data-on-click="openMenu" style="display: none; width: 44px; height: 44px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+      <a href="/search.html" aria-label="Search articles" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></a>
+      <a href="#subscribe" style="height: 44px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; color: #0A0A0B; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center">Subscribe</a>
+    </div>
+  </nav>
+
+  <section style="max-width: 1360px; margin: 0 auto; padding: 24px 32px 72px; position: relative; min-height: 640px">
+    <svg viewBox="0 0 1360 640" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0"><path d="M60 120 C 260 40, 180 420, 380 400 S 700 200, 820 380 S 1180 520, 1340 300" fill="none" stroke="#6B6B73" stroke-width="1.5"></path></svg>
+    <h1 style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(88px, 15vw, 230px); line-height: 0.88; margin: 0; color: #E6E3FF; text-align: center; letter-spacing: -0.01em; position: relative; z-index: 1">DECODE<br>TOMORROW</h1>
+
+    <div style="position: relative; z-index: 2; width: 300px; height: 380px; margin: -230px auto 0">
+      <div style="position: absolute; inset: 0; background: #5B3CFF; border-radius: 22px; transform: rotate(-9deg) translate(-26px, 6px)"></div>
+      <div style="position: absolute; inset: 0; background: #FFFFFF; border-radius: 22px; transform: rotate(-4deg) translate(-10px, 2px)"></div>
+      <div style="position: absolute; inset: 0; background: #16161A; border-radius: 22px; overflow: hidden; border: 6px solid #FFFFFF">
+        <img src="/img/cover.jpg" alt="Stylish man in a bomber jacket holding a smartphone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <a href="#latest" style="position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 6px 6px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; white-space: nowrap">EXPLORE <span style="width: 36px; height: 36px; border-radius: 999px; background: #5B3CFF; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a>
+      </div>
+      <svg width="54" height="54" viewBox="0 0 24 24" aria-hidden="true" style="position: absolute; right: -70px; top: -40px"><path d="M12 0 C13 9 15 11 24 12 C15 13 13 15 12 24 C11 15 9 13 0 12 C9 11 11 9 12 0Z" fill="#E6E3FF"></path></svg>
+    </div>
+
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; margin-top: 36px; position: relative; z-index: 2">
+      <p style="margin: 0; max-width: 260px; font-size: 15px; line-height: 1.55; color: #C9C9CF">Sharp stories on the <strong style="color: #E4FF3C">tech</strong> shaping how we live, work and play: explained clearly, reviewed honestly.</p>
+      <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #E4FF3C; font-style: italic; text-align: right">GADGETS /<br>PRIVACY /<br>SMART HOME /<br>LIFESTYLE</p>
+    </div>
+  </section>
+</header>
+
+
+<section id="latest" style="max-width: 1360px; margin: 0 auto; padding: 96px 32px 80px">
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px">
+    <h2 style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(56px, 8vw, 112px); line-height: 0.92; margin: 0">FRESHLY<br>PUBLISHED</h2>
+    <div style="display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+      <p style="margin: 0; font-size: 15px; font-weight: 500; max-width: 240px">For readers who like to know what's next, before it's everywhere.</p>
+      <a href="#" style="display: flex; align-items: center; gap: 12px; border: 1px solid #0A0A0B; border-radius: 999px; padding: 6px 6px 6px 20px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em">VIEW ALL ARTICLES <span style="width: 36px; height: 36px; border-radius: 999px; background: #0A0A0B; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></span></a>
+    </div>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px 20px">
+    <a href="/articles/tv-buying-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/tv-buying-guide-tall.jpg" alt="Man on a couch with a remote smiling at a large wall-mounted TV" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Buy a TV: What Actually Matters</h3>
+    </a>
+    <a href="/articles/soundbars.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/soundbars-tall.jpg" alt="Amazed man on a couch with a remote, a glowing soundbar under the TV" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Soundbars: Big TV Sound Without the Clutter</h3>
+    </a>
+    <a href="/articles/home-projectors.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/home-projectors-tall.jpg" alt="Man holding a portable projector that shows an ocean scene on a screen" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Home Projectors: A Giant Screen on a Budget</h3>
+    </a>
+    <a href="/articles/gaming-handhelds.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/gaming-handhelds-tall.jpg" alt="Man sitting cross-legged playing a handheld gaming console" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GAMING</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Handheld Gaming: Switch 2, Steam Deck and Beyond</h3>
+    </a>
+    <a href="/articles/portable-ssd.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/portable-ssd-tall.jpg" alt="Excited man holding up an orange portable SSD beside his laptop" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Portable SSDs: Fast, Tiny Storage Explained</h3>
+    </a>
+    <a href="/articles/smart-plugs-energy.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smart-plugs-energy-tall.jpg" alt="Smiling man plugging a smart plug into a wall outlet while holding his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Smart Plugs and Energy Monitors That Cut Your Power Bill</h3>
+    </a>
+    <a href="/articles/cable-management.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/cable-management-tall.jpg" alt="Man holding up a big tangle of charging cables with a funny grin" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Cable Management: Tame the Mess Behind Your Desk</h3>
+    </a>
+    <a href="/articles/digital-notebooks.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/digital-notebooks-tall.jpg" alt="Man leaning on a wall writing notes on an e-ink tablet with a stylus" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">E-Ink Notebooks: Handwriting Goes Digital</h3>
+    </a>
+    <a href="/articles/home-gym-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/home-gym-tech-tall.jpg" alt="Smiling man doing dumbbell curls while wearing a smartwatch" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">WELLNESS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Home Gym Tech: Smart Gear Worth the Space</h3>
+    </a>
+    <a href="/articles/phone-plan-savings.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/phone-plan-savings-tall.jpg" alt="Laughing man checking his phone while dropping a coin into a piggy bank" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Cut Your Phone Bill Without Losing Coverage</h3>
+    </a>
+    <a href="/articles/drones-beginners.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/drones-beginners-tall.jpg" alt="Smiling man with a drone controller looking up at a small gray drone hovering nearby" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Drones for Beginners: What to Buy and the Rules to Know</h3>
+    </a>
+    <a href="/articles/3d-printing.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/3d-printing-tall.jpg" alt="Man holding up a freshly printed orange 3D vase beside a desktop 3D printer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">3D Printing for Beginners: Is It Time to Start?</h3>
+    </a>
+    <a href="/articles/vr-headsets.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/vr-headsets-tall.jpg" alt="Man in a VR headset reaching out with a controller" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GAMING</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Is VR Worth It in 2026? A Beginner's Guide to Headsets</h3>
+    </a>
+    <a href="/articles/music-streaming.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/music-streaming-tall.jpg" alt="Man in headphones enjoying music on his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Music Streaming Compared: Spotify, Apple Music and More</h3>
+    </a>
+    <a href="/articles/laptop-care.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/laptop-care-tall.jpg" alt="Man wiping a laptop screen with a microfiber cloth" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Keep Your Laptop Running Like New</h3>
+    </a>
+    <a href="/articles/new-gadget-setup.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/new-gadget-setup-tall.jpg" alt="Man excitedly unboxing a new smartphone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Got a New Gadget? 10 Things to Do First</h3>
+    </a>
+    <a href="/articles/smart-kitchen.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smart-kitchen-tall.jpg" alt="Man in an apron with a smartphone beside a smart air fryer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Smart Kitchen Gadgets Worth the Counter Space</h3>
+    </a>
+    <a href="/articles/wireless-charging.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/wireless-charging-tall.jpg" alt="Man placing his phone on a glowing wireless charging pad" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Wireless Charging Explained: Qi2, MagSafe and More</h3>
+    </a>
+    <a href="/articles/monitor-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/monitor-guide-tall.jpg" alt="Man adjusting a computer monitor at a white desk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Choose a Computer Monitor</h3>
+    </a>
+    <a href="/articles/photo-organizing.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/photo-organizing-tall.jpg" alt="Man in an armchair scrolling through a photo grid on a tablet" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Tame Your Camera Roll: How to Organize Thousands of Photos</h3>
+    </a>
+    <a href="/articles/ereaders.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/ereaders-tall.jpg" alt="Smiling man in a mustard cardigan with a blanket over his shoulder holding an e-reader" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">E-Readers in 2026: Kindle, Kobo and How to Choose</h3>
+    </a>
+    <a href="/articles/esim-explained.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/esim-explained-tall.jpg" alt="Grinning traveler with a backpack and suitcase holding up a phone showing full signal bars" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">eSIMs Explained: The SIM Card Without the Card</h3>
+    </a>
+    <a href="/articles/streaming-subscriptions.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/streaming-subscriptions-tall.jpg" alt="Smiling man in a gray hoodie pointing a TV remote and holding a jar of coins" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Cut Your Streaming Bill Without Missing Out</h3>
+    </a>
+    <a href="/articles/pet-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/pet-tech-tall.jpg" alt="Smiling man hugging a golden retriever with a GPS tracker collar and holding a phone map" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Smart Tech for Pet Owners: What's Worth Buying</h3>
+    </a>
+    <a href="/articles/home-printers.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/home-printers-tall.jpg" alt="Smiling man in a blue shirt admiring a colorful photo print next to a white printer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Home Printers, and How to Stop Overpaying for Ink</h3>
+    </a>
+    <a href="/articles/wifi-fixes.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/wifi-fixes-tall.jpg" alt="Grinning man in a teal sweater holding a Wi-Fi router and a phone showing a strong Wi-Fi signal" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">10 Ways to Fix Slow Home Wi-Fi Without Buying Anything</h3>
+    </a>
+    <a href="/articles/public-wifi.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/public-wifi-tall.jpg" alt="Smiling man in a camel coat holding a coffee and a laptop showing a green padlock" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Public Wi-Fi: How to Stay Safe on Free Networks</h3>
+    </a>
+    <a href="/articles/bluetooth-speakers.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/bluetooth-speakers-tall.jpg" alt="Man in a yellow shirt grooving to music from a teal portable speaker" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Bluetooth Speakers for Every Budget</h3>
+    </a>
+    <a href="/articles/phone-accessibility.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/phone-accessibility-tall.jpg" alt="Smiling man in glasses holding up a phone showing the accessibility icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Hidden Phone Accessibility Features Everyone Should Know</h3>
+    </a>
+    <a href="/articles/mechanical-keyboards.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/mechanical-keyboards-tall.jpg" alt="Grinning man with headphones around his neck holding up a colorful mechanical keyboard" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Mechanical Keyboards: A Beginner's Guide</h3>
+    </a>
+    <a href="/articles/phone-photography.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/phone-photography-tall.jpg" alt="Smiling man in a rust corduroy shirt crouching to take a photo with his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">12 Ways to Take Better Photos With Your Phone</h3>
+    </a>
+    <a href="/articles/smart-thermostats.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smart-thermostats-tall.jpg" alt="Relaxed man in a cable-knit sweater holding a coffee mug and a phone showing a thermostat dial" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Smart Thermostats: Save Energy Without Thinking About It</h3>
+    </a>
+    <a href="/articles/cloud-storage.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/cloud-storage-tall.jpg" alt="Smiling man in a blue shirt holding up a phone and a laptop showing the same photo gallery" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Cloud Storage Compared: Which Plan Is Right for You?</h3>
+    </a>
+    <a href="/articles/two-factor-auth.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/two-factor-auth-tall.jpg" alt="Smiling man in a gray hoodie giving a thumbs up and holding a phone showing a green padlock" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Two-Factor Authentication in 15 Minutes</h3>
+    </a>
+    <a href="/articles/portable-power.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/portable-power-tall.jpg" alt="Smiling man in an olive jacket holding a power bank that is charging his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Power Banks and Portable Power Stations, Explained</h3>
+    </a>
+    <a href="/articles/robot-vacuums.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/robot-vacuums-tall.jpg" alt="Relaxed man with his feet up in a lounge chair while a white robot vacuum cleans the floor" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Are Robot Vacuums Worth It? A Buyer's Guide</h3>
+    </a>
+    <a href="/articles/car-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/car-tech-tall.jpg" alt="Smiling man driving with a phone showing a map in a dashboard mount" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Upgrade Your Car's Tech Without Buying a New Car</h3>
+    </a>
+    <a href="/articles/phone-battery-life.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/phone-battery-life-tall.jpg" alt="Smiling man in a blue windbreaker pointing at a phone showing a full battery" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Make Your Phone Battery Last All Day</h3>
+    </a>
+    <a href="/articles/sell-old-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/sell-old-tech-tall.jpg" alt="Grinning man holding up an old cell phone over a box of old phones, a tablet and cables" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">How to Sell, Trade In or Recycle Your Old Gadgets</h3>
+    </a>
+    <a href="/articles/podcast-starter.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/podcast-starter-tall.jpg" alt="Laughing man in headphones speaking into a podcast microphone on a boom arm" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">CULTURE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Start a Podcast on a Budget</h3>
+    </a>
+    <a href="/articles/budget-audio.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/budget-audio.jpg" alt="Smiling man with headphones around his neck holding out an open earbud case" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Budget Earbuds and Headphones</h3>
+    </a>
+    <a href="/articles/streaming-devices.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/streaming-devices.jpg" alt="Smiling man on a sofa pointing a TV remote with a bowl of popcorn" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Streaming Devices Explained: Roku vs. Fire TV vs. Apple TV vs. Google TV</h3>
+    </a>
+    <a href="/articles/slow-phone-fixes.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/slow-phone-fixes-tall.jpg" alt="Man with curly hair in a mustard sweater squinting at a slow phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Phone Running Slow? 10 Fixes Before You Upgrade</h3>
+    </a>
+    <a href="/articles/backups-made-simple.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/backups-made-simple-tall.jpg" alt="Smiling man in a teal overshirt holding up an external drive with a laptop under his arm" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Backups Made Simple: How to Never Lose Your Photos and Files</h3>
+    </a>
+    <a href="/articles/spotting-scams.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/spotting-scams-tall.jpg" alt="Skeptical man in a navy bomber jacket eyeing a suspicious message on his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Spotting Scams: Phishing Texts, Fake Calls and How to Stay Safe</h3>
+    </a>
+    <a href="/articles/tech-gifts.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/tech-gifts-tall.jpg" alt="Smiling man in a red sweater holding a stack of colorful wrapped gifts" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">3 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Tech Gifts for Every Budget</h3>
+    </a>
+    <a href="/articles/smart-lighting.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smart-lighting-tall.jpg" alt="Smiling man in a cream cardigan lit by violet and green light, holding a phone with a color wheel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Getting Started with Smart Lighting</h3>
+    </a>
+    <a href="/articles/tech-for-seniors.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/tech-for-seniors-tall.jpg" alt="Laughing grandfather in a tan cardigan waving at a video call on his phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">FAMILY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Tech for Seniors: Setting Up a Phone for Parents and Grandparents</h3>
+    </a>
+    <a href="/articles/budget-gaming.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/budget-gaming-tall.jpg" alt="Grinning man in a lime green hoodie gripping a handheld game console" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GAMING</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Gaming on a Budget</h3>
+    </a>
+    <a href="/articles/e-bikes-scooters.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/e-bikes-scooters-tall.jpg" alt="Laughing man in a navy rain jacket riding a black e-bike and reaching out one arm" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Electric Bikes and Scooters: What to Know Before You Buy</h3>
+    </a>
+    <a href="/articles/mesh-wifi.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/mesh-wifi.jpg" alt="Smiling man streaming on a tablet on his sofa with a mesh Wi-Fi unit on the shelf" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Wi-Fi Dead Zones, Fixed: Mesh Routers, Extenders and What Actually Works</h3>
+    </a>
+    <a href="/articles/password-managers.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/password-managers.jpg" alt="Smiling man in a yellow hoodie holding up a phone showing a glowing key icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Password Managers Explained: Why You Need One and How to Switch</h3>
+    </a>
+    <a href="/articles/budget-tablets.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/budget-tablets.jpg" alt="Smiling man reclining in a leather chair reading on a tablet" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Budget Tablets for Reading, Streaming and School</h3>
+    </a>
+    <a href="/articles/usb-c-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/usb-c-guide.jpg" alt="Smiling man holding coiled USB-C cables in one hand and a charger in the other" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">USB-C, Finally: The Simple Guide to Cables, Chargers and Speeds</h3>
+    </a>
+    <a href="/articles/refurbished-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/refurbished-tech.jpg" alt="Smiling man in a denim shirt inspecting a refurbished smartphone at a workbench" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Should You Buy Refurbished Tech? What to Know Before You Save</h3>
+    </a>
+    <a href="/articles/travel-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/travel-tech.jpg" alt="Smiling traveler with a backpack and suitcase checking his smartphone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">TRAVEL</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Smart Traveler's Tech Checklist</h3>
+    </a>
+    <a href="/articles/parental-controls.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/parental-controls.jpg" alt="Smiling father and son looking at a tablet together on the sofa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">FAMILY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">3 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Kids and Screens: A Practical Guide to Parental Controls</h3>
+    </a>
+    <a href="/articles/sleep-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/sleep-tech.jpg" alt="Man in pajamas placing his phone face-down beside a glowing sunrise alarm clock" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">WELLNESS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Better Sleep, Less Screen: Tech That Helps You Wind Down</h3>
+    </a>
+    <a href="/articles/home-office-upgrade.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/home-office-upgrade.jpg" alt="Smiling man typing at a tidy home office desk with a monitor, laptop stand and lamp" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Home Office Upgrade: Small Changes That Make a Big Difference</h3>
+    </a>
+    <a href="/articles/digital-spring-clean.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/digital-spring-clean.jpg" alt="Relaxed man on a sofa with a laptop and phone, smiling after decluttering his devices" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">3 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Spring-Clean Your Digital Life</h3>
+    </a>
+    <a href="/articles/budget-laptops.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/budget-laptops.jpg" alt="Student smiling while typing on a laptop at a desk" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GADGETS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Best Budget Laptops for Students and Side Hustlers</h3>
+    </a>
+    <a href="/articles/smartphone-guide.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smartphone-guide.jpg" alt="Smiling man holding up three smartphones to compare them" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PHONES</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Smartphone Buyer's Guide: Which Phone Fits Your Life?</h3>
+    </a>
+    <a href="/articles/privacy-checkup.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/privacy-checkup.jpg" alt="Man in glasses holding a smartphone showing a glowing padlock icon" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">PRIVACY</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Your Data Is the Product: A 15-Minute Privacy Checkup</h3>
+    </a>
+    <a href="/articles/smart-home-starter.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/smart-home-starter.jpg" alt="Smiling man on a sofa holding a smartphone beside a smart speaker and glowing lamp" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">SMART HOME</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Smart Home Starter Kit: What's Worth Buying (and What Isn't)</h3>
+    </a>
+    <a href="/articles/chip-race.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/chip-race.jpg" alt="Engineer in a cleanroom suit holding up a rainbow-colored silicon wafer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">EXPLAINERS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Inside the Chip Race: Why Processors Shape Everything You Use</h3>
+    </a>
+    <a href="/articles/digital-minimalist.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/digital-minimalist.jpg" alt="Man reading a book at a café table with coffee and his phone face-down" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">LIFESTYLE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Digital Minimalist's Phone Setup</h3>
+    </a>
+    <a href="/articles/work-anywhere-kit.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/work-anywhere-kit.jpg" alt="Smiling man working on a laptop at a café table with earbuds, charger, power bank and latte" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">GEAR</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Building the Perfect Work-From-Anywhere Kit</h3>
+    </a>
+    <a href="/articles/wearables-wellness.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/wearables-wellness.jpg" alt="Smiling runner checking a smartwatch on his wrist mid-stride" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">WELLNESS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Wearables and Wellness: Do Fitness Trackers Really Change Habits?</h3>
+    </a>
+    <a href="/articles/retro-tech.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/retro-tech.jpg" alt="Man in a corduroy jacket holding a vinyl record with a film camera, turntable and flip phone" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">CULTURE</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">The Rise of Retro Tech: Why Flip Phones, Film Cameras and Vinyl Are Back</h3>
+    </a>
+    <a href="/articles/gadgets-under-50.html" style="display: flex; flex-direction: column; gap: 14px">
+      <div style="position: relative; aspect-ratio: 4 / 5; border-radius: 20px; overflow: hidden">
+        <img src="/img/gadgets-under-50.jpg" alt="Smiling silver-haired man presenting a table of small gadgets including a power bank, earbuds, speaker and smart plug" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%">
+        <span style="position: absolute; top: 14px; left: 14px; background: #FFFFFF; color: #0A0A0B; border-radius: 999px; padding: 6px 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em">DEALS</span>
+      </div>
+      <div style="font-size: 12px; font-weight: 600; color: #5C5C63; letter-spacing: 0.04em">4 min read</div>
+      <h3 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 22px; line-height: 1.1; text-transform: uppercase">Gadgets Under $50 That Make Life Easier</h3>
+    </a>
+  </div>
+</section>
+
+
+<section id="categories" style="background: #FFFFFF; padding: 88px 0">
+  <div style="max-width: 1360px; margin: 0 auto; padding: 0 32px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-bottom: 40px">
+      <h2 style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(48px, 6vw, 80px); line-height: 0.95; margin: 0">FEATURED CATEGORIES</h2>
+      <div style="display: flex; gap: 10px">
+        <button aria-label="Previous categories" data-on-click="prevCats" disabled="" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid #C9C9CF; background: #FFFFFF; color: #A1A1AA; cursor: default; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+        <button aria-label="Next categories" data-on-click="nextCats" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid #0A0A0B; background: #0A0A0B; color: #FFFFFF; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+      </div>
+    </div>
+    <div class="wx-track" data-ref="setTrack" data-on-scroll="onTrackScroll" style="display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: 4px">
+      
+        <a class="wx-tile" href="/categories/phones-laptops.html" style="flex: 0 0 auto; scroll-snap-align: start; height: 260px; border-radius: 20px; background-color: #0A0A0B; background-image: linear-gradient(to top, rgba(10,10,11,0.88) 0%, rgba(10,10,11,0.15) 50%, rgba(10,10,11,0.35) 100%), url(/img/cat-01-phones-laptops.jpg); background-size: cover; background-position: 70% center; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em">01</span>
+          <span style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">PHONES &amp; LAPTOPS</span>
+        </a>
+      
+        <a class="wx-tile" href="/categories/smart-home.html" style="flex: 0 0 auto; scroll-snap-align: start; height: 260px; border-radius: 20px; background-color: #5B3CFF; background-image: linear-gradient(to top, rgba(10,10,11,0.85) 0%, rgba(10,10,11,0.1) 50%, rgba(10,10,11,0.3) 100%), url(/img/cat-02-smart-home.jpg); background-size: cover; background-position: 40% center; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em">02</span>
+          <span style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">SMART HOME</span>
+        </a>
+      
+        <a class="wx-tile" href="/categories/privacy-security.html" style="flex: 0 0 auto; scroll-snap-align: start; height: 260px; border-radius: 20px; background-color: #E6E3FF; background-image: linear-gradient(to top, rgba(10,10,11,0.88) 0%, rgba(10,10,11,0.15) 50%, rgba(10,10,11,0.3) 100%), url(/img/cat-03-privacy.jpg); background-size: cover; background-position: 60% center; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em">03</span>
+          <span style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">PRIVACY &amp; SECURITY</span>
+        </a>
+      
+        <a class="wx-tile" href="/categories/wellness-wearables.html" style="flex: 0 0 auto; scroll-snap-align: start; height: 260px; border-radius: 20px; background-color: #FF6B3D; background-image: linear-gradient(to top, rgba(10,10,11,0.88) 0%, rgba(10,10,11,0.15) 50%, rgba(10,10,11,0.3) 100%), url(/img/cat-04-wellness.jpg); background-size: cover; background-position: 65% center; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em">04</span>
+          <span style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">WELLNESS &amp; WEARABLES</span>
+        </a>
+      
+        <a class="wx-tile" href="/categories/tech-lifestyle.html" style="flex: 0 0 auto; scroll-snap-align: start; height: 260px; border-radius: 20px; background-color: #F4F4F1; background-image: linear-gradient(to top, rgba(10,10,11,0.88) 0%, rgba(10,10,11,0.2) 50%, rgba(10,10,11,0.3) 100%), url(/img/cat-05-lifestyle.jpg); background-size: cover; background-position: 60% center; color: #FFFFFF; padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em">05</span>
+          <span style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">TECH LIFESTYLE</span>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+
+<section id="subscribe" style="background: #E4FF3C; padding: 96px 0; position: relative; overflow: hidden">
+  <svg viewBox="0 0 300 200" aria-hidden="true" style="position: absolute; right: 4%; top: 40px; width: 280px"><path d="M10 120 L60 90 M10 120 L60 150 M10 120 C 90 120, 120 40, 170 60 S 150 170, 200 150 S 260 30, 290 90" fill="none" stroke="#0A0A0B" stroke-width="2"></path></svg>
+  <div style="max-width: 1360px; margin: 0 auto; padding: 0 32px; display: flex; gap: 48px; flex-wrap: wrap; align-items: flex-end; position: relative">
+    <div style="flex: 999 1 560px; min-width: 0">
+      <h2 style="font-family: Anton, sans-serif; font-weight: 400; font-size: clamp(52px, 7vw, 100px); line-height: 0.94; margin: 0 0 32px">GET THE SIGNAL,<br>NOT THE NOISE.<br>SUBSCRIBE NOW!</h2>
+      <p style="margin: 0 0 28px; font-size: 16px; line-height: 1.6; max-width: 520px">A free weekly email with our newest guides, the deals worth your money and the big tech news in plain English. No spam, unsubscribe anytime.</p>
+      <div data-if="subOpen">
+      <form data-on-submit="subscribe" novalidate="" style="display: flex; gap: 10px; flex-wrap: wrap; max-width: 560px; position: relative">
+        <label for="email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required="" placeholder="you@email.com" value="" data-on-change="onSubEmail" aria-describedby="sub-msg" style="flex: 1 1 260px; height: 54px; border-radius: 999px; border: 2px solid #0A0A0B; background: transparent; padding: 0 22px; font: 500 15px Inter, sans-serif; color: #0A0A0B">
+        <div aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden"><label for="company">Company</label><input id="company" name="company" tabindex="-1" autocomplete="off" value="" data-on-change="onSubTrap"></div>
+        <button type="submit" style="height: 54px; padding: 0 28px; border-radius: 999px; border: none; background: #0A0A0B; color: #FFFFFF; font: 700 13px Inter, sans-serif; letter-spacing: 0.08em; cursor: pointer">JOIN FREE</button>
+      </form>
+      <p id="sub-msg" aria-live="polite" style="margin: 12px 0 0; min-height: 20px; font-size: 14px; font-weight: 700; color: #7A1500"></p>
+      <p style="margin: 6px 0 0; font-size: 13px; line-height: 1.5; color: #26262B; max-width: 520px">Free, weekly, one click to unsubscribe. See our <a href="/pages/privacy.html" style="text-decoration: underline; font-weight: 600">privacy policy</a>.</p>
+      </div>
+      <div data-if="subDone" hidden="">
+      <div role="status" style="max-width: 560px; border-radius: 28px; background: #0A0A0B; color: #FFFFFF; padding: 24px 28px; display: flex; gap: 16px; align-items: center">
+        <span style="flex: none; width: 44px; height: 44px; border-radius: 999px; background: #E4FF3C; color: #0A0A0B; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Anton, sans-serif; font-size: 28px; line-height: 1; text-transform: uppercase">You're in!</span><span style="font-size: 14px; color: #C9C9CF">Watch your inbox for the next Wyonolux briefing.</span></span>
+      </div>
+      </div>
+    </div>
+    <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 28px">
+    <img src="/img/subscribe.jpg" alt="Smiling man in glasses reading a digital magazine on a tablet in an armchair" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 4 / 5; border-radius: 48px 48px 48px 120px; object-fit: cover; object-position: center 30%">
+    <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em">
+      <li style="border-top: 1.5px solid #0A0A0B; padding-top: 14px">WEEKLY TECH BRIEFING</li>
+      <li style="border-top: 1.5px solid #0A0A0B; padding-top: 14px">NEW GUIDES &amp; BUYING ADVICE</li>
+      <li style="border-top: 1.5px solid #0A0A0B; padding-top: 14px">DEALS WORTH YOUR MONEY</li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+
+<section id="events" style="background: #0A0A0B; color: #FFFFFF; padding: 88px 0">
+  <div style="max-width: 1360px; margin: 0 auto; padding: 0 32px; display: flex; gap: 48px; flex-wrap: wrap">
+    <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+      <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #E4FF3C">TECH CALENDAR</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9C9CF; max-width: 280px">The big tech shows worth watching this year, where the next wave of gadgets gets revealed.</p>
+      <a href="/events.html" style="height: 48px; padding: 0 22px; border-radius: 999px; background: #E4FF3C; color: #0A0A0B; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center">Full calendar</a>
+    </div>
+    <div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column">
+      
+        <a href="https://www.ces.tech/" data-end="2027-01-09" target="_blank" rel="noopener" style="display: flex; gap: 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid #2A2A30; flex-wrap: wrap">
+          <span style="width: 120px; font-size: 13px; color: #E4FF3C; font-weight: 700; letter-spacing: 0.06em">JAN 6–9</span>
+          <span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Anton, sans-serif; font-size: clamp(30px, 4vw, 48px); line-height: 1; text-transform: uppercase">CES 2027</span>
+            <span style="font-size: 14px; color: #A1A1AA">Las Vegas, USA · TVs, laptops, smart home and car tech kick off the year.</span>
+          </span>
+        </a>
+      
+        <a href="https://www.mwcbarcelona.com/" data-end="2027-03-04" target="_blank" rel="noopener" style="display: flex; gap: 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid #2A2A30; flex-wrap: wrap">
+          <span style="width: 120px; font-size: 13px; color: #E4FF3C; font-weight: 700; letter-spacing: 0.06em">MAR 1–4</span>
+          <span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Anton, sans-serif; font-size: clamp(30px, 4vw, 48px); line-height: 1; text-transform: uppercase">MWC Barcelona</span>
+            <span style="font-size: 14px; color: #A1A1AA">Barcelona, Spain · The phone and mobile world’s biggest show.</span>
+          </span>
+        </a>
+      
+        <a href="https://www.sxsw.com/" data-end="2027-03-21" target="_blank" rel="noopener" style="display: flex; gap: 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid #2A2A30; flex-wrap: wrap">
+          <span style="width: 120px; font-size: 13px; color: #E4FF3C; font-weight: 700; letter-spacing: 0.06em">MAR 15–21</span>
+          <span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Anton, sans-serif; font-size: clamp(30px, 4vw, 48px); line-height: 1; text-transform: uppercase">SXSW 2027</span>
+            <span style="font-size: 14px; color: #A1A1AA">Austin, USA · Tech, film and music collide for a week.</span>
+          </span>
+        </a>
+      
+        <a href="https://www.computextaipei.com.tw/" data-end="2027-06-04" target="_blank" rel="noopener" style="display: flex; gap: 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid #2A2A30; flex-wrap: wrap">
+          <span style="width: 120px; font-size: 13px; color: #E4FF3C; font-weight: 700; letter-spacing: 0.06em">JUN 1–4</span>
+          <span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Anton, sans-serif; font-size: clamp(30px, 4vw, 48px); line-height: 1; text-transform: uppercase">Computex 2027</span>
+            <span style="font-size: 14px; color: #A1A1AA">Taipei, Taiwan · PC chips, gaming laptops and new hardware.</span>
+          </span>
+        </a>
+      
+        <a href="https://www.ifa-berlin.com/" data-end="2027-09-07" target="_blank" rel="noopener" style="display: flex; gap: 32px; align-items: baseline; padding: 18px 0; border-top: 1px solid #2A2A30; flex-wrap: wrap">
+          <span style="width: 120px; font-size: 13px; color: #E4FF3C; font-weight: 700; letter-spacing: 0.06em">SEP 3–7</span>
+          <span style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px">
+            <span style="font-family: Anton, sans-serif; font-size: clamp(30px, 4vw, 48px); line-height: 1; text-transform: uppercase">IFA Berlin</span>
+            <span style="font-size: 14px; color: #A1A1AA">Berlin, Germany · Europe’s biggest show for home tech and appliances.</span>
+          </span>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+
+<footer style="background: #0A0A0B; color: #A1A1AA; border-top: 1px solid #2A2A30">
+  <div style="max-width: 1360px; margin: 0 auto; padding: 40px 32px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 13px">
+    <span style="font-family: Anton, sans-serif; font-size: 22px; letter-spacing: 0.06em; color: #FFFFFF">WYONOLUX</span>
+    <div style="display: flex; gap: 24px; flex-wrap: wrap"><a href="/pages/about.html">About</a><a href="/pages/about.html#advertising">Advertise</a><a href="/pages/about.html#contact">Contact</a><a href="/pages/privacy.html">Privacy</a></div>
+    <span>© 2026 Wyonolux. All rights reserved.</span>
+  </div>
+</footer>
+<div data-if="menuOpen" hidden="">
+<div style="position: fixed; inset: 0; z-index: 100; display: flex; justify-content: flex-end">
+<button class="wx-scrim" aria-label="Close menu" data-on-click="closeMenu" style="position: absolute; inset: 0; border: none; background: rgba(10,10,11,0.6); cursor: pointer"></button>
+<nav class="wx-drawer" aria-label="Site menu" style="position: relative; width: min(86vw, 380px); height: 100%; background: #0A0A0B; color: #FFFFFF; padding: 24px 28px 32px; display: flex; flex-direction: column; gap: 28px; overflow-y: auto; border-left: 1px solid #26262B; font-family: Inter, system-ui, sans-serif">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="font-family: Anton, sans-serif; font-size: 22px; letter-spacing: 0.06em">WYONOLUX</span>
+<button aria-label="Close menu" data-on-click="closeMenu" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div style="display: flex; flex-direction: column"><a class="wx-big" href="/search.html" data-on-click="closeMenu" style="display: flex; align-items: center; gap: 14px; font-family: Anton, sans-serif; font-size: 36px; line-height: 1.1; text-transform: uppercase; padding: 10px 0; border-bottom: 1px solid #26262B"><span style="color: #E4FF3C; display: flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></span>Search</a><a class="wx-big" href="#top" data-on-click="closeMenu" style="display: flex; align-items: baseline; gap: 14px; font-family: Anton, sans-serif; font-size: 36px; line-height: 1.1; text-transform: uppercase; padding: 10px 0; border-bottom: 1px solid #26262B"><span style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E4FF3C">01</span>Home</a><a class="wx-big" href="#latest" data-on-click="closeMenu" style="display: flex; align-items: baseline; gap: 14px; font-family: Anton, sans-serif; font-size: 36px; line-height: 1.1; text-transform: uppercase; padding: 10px 0; border-bottom: 1px solid #26262B"><span style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E4FF3C">02</span>Latest stories</a><a class="wx-big" href="#categories" data-on-click="closeMenu" style="display: flex; align-items: baseline; gap: 14px; font-family: Anton, sans-serif; font-size: 36px; line-height: 1.1; text-transform: uppercase; padding: 10px 0; border-bottom: 1px solid #26262B"><span style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E4FF3C">03</span>Categories</a><a class="wx-big" href="#events" data-on-click="closeMenu" style="display: flex; align-items: baseline; gap: 14px; font-family: Anton, sans-serif; font-size: 36px; line-height: 1.1; text-transform: uppercase; padding: 10px 0; border-bottom: 1px solid #26262B"><span style="font-family: Inter, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: #E4FF3C">04</span>Events</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><a class="wx-small" href="/pages/about.html" data-on-click="closeMenu" style="font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #A1A1AA; padding: 6px 0">About</a><a class="wx-small" href="/pages/about.html#contact" data-on-click="closeMenu" style="font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #A1A1AA; padding: 6px 0">Contact</a><a class="wx-small" href="/pages/about.html#advertising" data-on-click="closeMenu" style="font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #A1A1AA; padding: 6px 0">Advertise</a><a class="wx-small" href="/pages/privacy.html" data-on-click="closeMenu" style="font-size: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #A1A1AA; padding: 6px 0">Privacy</a></div>
+<a href="#subscribe" data-on-click="closeMenu" style="margin-top: auto; height: 52px; border-radius: 999px; background: #E4FF3C; color: #0A0A0B; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; display: flex; align-items: center; justify-content: center">Subscribe</a>
+</nav>
+</div>
+</div>
+</div>
+
+</body>
+</html>
