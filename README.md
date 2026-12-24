@@ -16,3 +16,8 @@ Deploy (keeps the newsletter signup working)
 5. Domain management > Add a domain > your GoDaddy domain, then follow Netlify's DNS steps.
 
 Quick preview only (no newsletter signup): drag the "public" folder onto https://app.netlify.com/drop
+
+Hosting on Hostinger (Node.js app)
+- server.mjs serves public/ and runs the newsletter, contact and advertising forms (no npm packages, no build step).
+- Entry file: server.mjs. Start command: npm start.
+- Environment variables to add in hPanel: RESEND_API_KEY and RESEND_SEGMENT_ID (same values as Netlify).
