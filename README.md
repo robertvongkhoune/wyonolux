@@ -21,3 +21,7 @@ Hosting on Hostinger (Node.js app)
 - server.mjs serves public/ and runs the newsletter, contact and advertising forms (no npm packages, no build step).
 - Entry file: server.mjs. Start command: npm start.
 - Environment variables to add in hPanel: RESEND_API_KEY and RESEND_SEGMENT_ID (same values as Netlify).
+
+Internal link rule
+- No linking back and forth. If article A links to article B, article B must not link back to A. This covers links in the text, the "Keep reading" line and the "More in ..." cards.
+- Run python3 tools/check-links.py before publishing.
