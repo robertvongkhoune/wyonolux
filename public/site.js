@@ -236,7 +236,7 @@
     if (!cf) return;
     var line = document.getElementById(lineId), done = document.getElementById(doneId);
     var btn = $('button[type=submit]', cf), sending = false;
-    var fail3 = 'We couldn\u2019t send your message just now. Please try again in a minute, or email ' + (kind === 'advertise' ? 'Marketing@Wyonolux.com' : 'support@wyonolux.com') + '.';
+    var fail3 = 'We couldn\u2019t send your message just now. Please try again in a minute, or email contact@wyonolux.com.';
     var f = function (n) { return cf.elements[n]; };
     var val = function (n) { return f(n) ? f(n).value.trim() : ''; };
     cf.addEventListener('input', function () { line.textContent = ''; });

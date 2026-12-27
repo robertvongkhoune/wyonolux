@@ -1,19 +1,19 @@
 // Wyonolux contact + advertising forms: emails each message through Resend.
-//   Contact page   -> support@wyonolux.com
-//   Advertise page -> Marketing@Wyonolux.com (kind: "advertise")
+//   Contact page   -> contact@wyonolux.com
+//   Advertise page -> contact@wyonolux.com (kind: "advertise")
 // Uses the same RESEND_API_KEY as the newsletter signup. The sender address is on the
-// verified news.wyonolux.com domain; "Reply" in your inbox goes straight to the visitor.
+// verified wyonolux.com domain; "Reply" in your inbox goes straight to the visitor.
 // No npm packages needed: it talks to the Resend API directly.
 
 const API = 'https://api.resend.com/emails';
-const TO = 'support@wyonolux.com';
-const TO_ADS = 'Marketing@Wyonolux.com';
+const TO = 'contact@wyonolux.com';
+const TO_ADS = 'contact@wyonolux.com';
 const INTERESTS = ['Display ads', 'Sponsored article', 'Newsletter sponsorship', 'Something else'];
 const BUDGETS = ['Not sure yet', 'Under $500', '$500 – $2,000', '$2,000 – $5,000', '$5,000+'];
-const FROM = 'Wyonolux Contact Form <contact@news.wyonolux.com>';
+const FROM = 'Wyonolux Contact Form <contact@wyonolux.com>';
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const TOPICS = ['General question', 'Story tip or correction', 'Advertising & partnerships', 'Privacy request', 'Website problem'];
-const SORRY = "We couldn't send your message just now. Please try again in a minute, or email support@wyonolux.com.";
+const SORRY = "We couldn't send your message just now. Please try again in a minute, or email contact@wyonolux.com.";
 
 const reply = (status, body) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
@@ -85,7 +85,7 @@ export default async (req) => {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: ads ? 'Wyonolux Advertising <advertise@news.wyonolux.com>' : FROM,
+        from: ads ? 'Wyonolux Advertising <contact@wyonolux.com>' : FROM,
         to: [ads ? TO_ADS : TO],
         reply_to: email,
         subject: (ads ? `[Wyonolux Advertising] ${org}: ${interest}` : `[Wyonolux] ${topic}: ${name}`).slice(0, 200),
