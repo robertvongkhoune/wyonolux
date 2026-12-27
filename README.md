@@ -25,3 +25,6 @@ Hosting on Hostinger (Node.js app)
 Internal link rule
 - No linking back and forth. If article A links to article B, article B must not link back to A. This covers links in the text, the "Keep reading" line and the "More in ..." cards.
 - Run python3 tools/check-links.py before publishing.
+
+Price rule
+- Any article that gives prices must say they were checked when it was written, for example "prices checked December 2026" in the heading, or a note at the end.
